@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Privacy: suppress the Referer header on every outbound navigation. -->
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      name="description"
+      content="Privacy-preserving phishing self-check and interactive game for young people in Hong Kong."
+    />
+    <title>釣魚自檢 · Phishing Self-Check HK</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="a11y.skip">跳至主要內容</a>
+
+    <header class="site-header">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path
+            d="M12 3l7 3v5.5c0 4.3-2.9 7.6-7 9.5-4.1-1.9-7-5.2-7-9.5V6l7-3z"
+            stroke="currentColor"
+            stroke-width="1.6"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M9 12l2 2 4-4.5"
+            stroke="currentColor"
+            stroke-width="1.6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+        <span data-i18n="brand.name">釣魚自檢</span>
+      </div>
+
+      <button
+        id="lang-toggle"
+        class="lang-toggle"
+        type="button"
+        aria-label="Switch language / 切換語言"
+      >
+        EN
+      </button>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <p class="eyebrow" data-i18n="hero.eyebrow">香港 · 為年輕人而設</p>
+        <h1 data-i18n="hero.title">收到可疑連結？先查清楚，再決定是否點擊。</h1>
+        <p class="lede" data-i18n="hero.lede">
+          釣魚自檢是一個私隱優先的雙語平台：檢查網址風險、查看電郵外洩紀錄，再透過互動遊戲練習拆解騙局。所有檢查即時完成，不儲存你輸入的內容。
+        </p>
+
+        <div class="status" id="health-status" data-state="checking" role="status" aria-live="polite">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="health-text" data-i18n="status.checking">正在檢查服務狀態…</span>
+        </div>
+      </section>
+
+      <section class="cards" aria-labelledby="features-heading">
+        <h2 id="features-heading" class="visually-hidden" data-i18n="cards.label">平台功能</h2>
+
+        <article class="card">
+          <span class="badge" data-i18n="badge.sprint1">Sprint 1</span>
+          <h3 data-i18n="card.url.title">網址風險檢查</h3>
+          <p data-i18n="card.url.body">
+            貼上網址，取得清楚的風險等級與原因，而不是一個無從解釋的分數。
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="badge" data-i18n="badge.sprint2">Sprint 2</span>
+          <h3 data-i18n="card.breach.title">電郵外洩檢查</h3>
+          <p data-i18n="card.breach.body">
+            只輸入電郵地址，檢查是否出現在已知外洩事件中。永遠不會要求密碼。
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="badge" data-i18n="badge.sprint3">Sprint 3</span>
+          <h3 data-i18n="card.game.title">互動情境遊戲</h3>
+          <p data-i18n="card.game.body">
+            以香港常見騙局為藍本的分支情境，每個選擇都有即時後果與簡短解說。
+          </p>
+        </article>
+      </section>
+
+      <section class="privacy" aria-labelledby="privacy-heading">
+        <h2 id="privacy-heading" data-i18n="privacy.title">私隱優先，由第一天開始</h2>
+        <ul>
+          <li data-i18n="privacy.p1">不設密碼欄位，亦不收集學校或學生身份資料。</li>
+          <li data-i18n="privacy.p2">
+            輸入的網址與電郵只作即時檢查，不會寫入資料庫或伺服器日誌。
+          </li>
+          <li data-i18n="privacy.p3">
+            不使用第三方追蹤、廣告或外部字體；頁面不載入其他網站的資源。
+          </li>
+          <li data-i18n="privacy.p4">
+            檢查結果是風險估計，不能代替官方警告；遇到可疑訊息，請向相關機構核實。
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p data-i18n="footer.note">COMP3000HK Computing Project · Sprint 0 骨架</p>
+      <p class="muted" data-i18n="footer.disclaimer">本網站仍在開發中，只供教育用途。</p>
+    </footer>
+
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
